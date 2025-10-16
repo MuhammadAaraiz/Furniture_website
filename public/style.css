@@ -1,0 +1,422 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+
+
+
+/* NavBar_Section */
+.nav_container {
+    background-color: rgba(0, 0, 0, 0.9);
+}
+
+.nav_off_div {
+    background-color: #2f2f2f;
+    /* background-color: #3b5d4f; */
+}
+
+.nav_items a {
+
+    text-decoration: none;
+}
+
+.links_style {
+    color: rgb(214, 177, 177);
+}
+
+.links_style:hover {
+    color: whitesmoke;
+}
+
+.nav_items li:hover {
+    list-style: square;
+    color: whitesmoke;
+}
+
+.shop {
+    border-bottom: 2px solid whitesmoke;
+    background-color: #2f2f2f;
+    color: whitesmoke;
+}
+
+.nav_items {
+    list-style: upper-roman;
+    color: whitesmoke;
+    gap: 15px;
+    font-size: 18px;
+    text-align: center;
+}
+
+.nav_items li {
+    margin: 0px 10px;
+}
+
+/* Hero_Section */
+
+
+.hero_container {
+    background-color: rgb(59, 93, 79);
+    padding: 25px 0px 0px 0px;
+}
+
+.hero_content_container {
+    color: whitesmoke;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    flex-wrap: wrap;
+}
+
+.hero_content_container h1 {
+    font-size: 35px;
+    text-align: left;
+    font-weight: bold;
+}
+
+.hero_content_container p {
+    color: rgb(214, 177, 177);
+    font-size: 15px;
+    text-align: left;
+    font-weight: 100;
+}
+
+
+.first_hero_btn {
+    margin-top: 10px;
+    background-color: rgb(245, 192, 43);
+    color: #543006;
+    width: 120px;
+    font-size: 15px;
+    padding: 10px;
+    border: none;
+    border-radius: 50px;
+}
+
+
+
+.first_hero_btn:hover {
+    color: whitesmoke;
+    background-color: rgba(0, 0, 0, 0.9);
+}
+
+.hero_content {
+    text-align: left;
+}
+
+
+
+
+
+
+
+
+/* Cards_section */
+.card_container {
+    background-color: #f0f2f1;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.card_div {
+    padding-top: 100px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 90%;
+}
+
+.img_div {
+    transition: transform 0.6s ease;
+    border-radius: 10px;
+    border: 10px 10px 10px 10px solid yellow;
+}
+
+.img_div:hover {
+    cursor: pointer;
+    transform: translateY(-10px);
+}
+
+.img_div:hover .card_body {
+    background-color: rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 20px;
+    color: whitesmoke;
+}
+
+.card_text {
+    text-align: left;
+}
+
+.card-text {
+    color: rgb(60, 92, 83);
+    font-weight: 100
+}
+
+.card_text p {
+    opacity: 0.8;
+    font-weight: 200;
+    font-size: 15px;
+}
+
+.card_btn {
+    margin-top: 10px;
+    background-color: rgb(47, 47, 47);
+    color: whitesmoke;
+    width: 120px;
+    font-size: 15px;
+    padding: 10px;
+    border: none;
+    border-radius: 50px;
+}
+
+
+
+/* Why_chose_us_section */
+
+.img_divi {
+    border-radius: 40px;
+    padding: 20px;
+}
+
+.why_chose_us {
+    padding-top: 50px;
+    text-align: left;
+}
+
+.why_chose_us_container {
+    padding-top: 100px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 90%;
+}
+
+
+/* Testimonials_section */
+.para {
+    color: gray;
+    font-weight: 400;
+    font-size: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100%;
+
+}
+
+.container {
+    text-align: center;
+    padding: 100px
+}
+
+
+
+
+
+
+
+/* Second_card_section */
+.img__links {
+    text-decoration: none;
+    color: brown;
+    font-weight: 300;
+
+}
+
+.img {
+    background-color: #dde4e4;
+    border-radius: 20px;
+    width: 80%
+}
+
+
+
+
+/* Footer__Section */
+
+.footer {
+    background-color: #2f2f2f;
+    color: #f2f2f2;
+    padding: 60px 20px 20px;
+    font-family: "Poppins", sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: auto;
+    gap: 40px;
+}
+
+.footer h2,
+.footer h3 {
+    color: #e0b97b;
+    margin-bottom: 15px;
+}
+
+.footer-about {
+    flex: 1 1 250px;
+}
+
+.footer-about p {
+    line-height: 1.6;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links ul li {
+    margin: 8px 0;
+}
+
+.footer-links ul li a {
+    color: #f2f2f2;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links ul li a:hover {
+    color: #e0b97b;
+}
+
+.footer-contact p {
+    margin: 8px 0;
+}
+
+.footer-social .social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.footer-social a {
+    color: #f2f2f2;
+    font-size: 20px;
+    transition: color 0.3s ease;
+}
+
+.footer-social a:hover {
+    color: #e0b97b;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    border-top: 1px solid #444;
+    padding-top: 15px;
+    font-size: 0.9rem;
+    color: #bbb;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-social .social-icons {
+        justify-content: center;
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+    .carosal_img {
+        height: 100%;
+    }
+
+    .hero_content_container h5 {
+        font-size: 15px;
+        color: white;
+        text-align: center;
+    }
+
+    .hero_content_para {
+        font-size: 10px;
+        font-weight: 200;
+        font-style: italic;
+        text-align: center;
+    }
+
+    .hero_content {
+        text-align: center;
+    }
+
+    .first_hero_btn {
+        margin-top: 10px;
+        background-color: rgb(245, 192, 43);
+        color: #543006;
+        width: 100px;
+        font-size: 10px;
+        padding: 5px;
+        border: none;
+        border-radius: 10px;
+    }
+}
+
+@media screen and (min-width: 768px) {
+    .hero_content_container h5 {
+        font-size: 40px;
+        color: white;
+        text-align: center;
+    }
+
+    .hero_content_para {
+        font-size: 20px;
+        font-weight: 200;
+        font-style: italic;
+        text-align: center;
+    }
+
+    .hero_content {
+        text-align: center;
+    }
+
+}
+
+
+
+/* Shop_Section */
+.shop_head {
+    padding: 100px;
+    padding-top: 150px;
+    background-color: #2f2f2f;
+    font-size: 50px;
+    color: whitesmoke;
+}
+
+/* About_section */
+
+.team_links {
+    color: #2f2f2f;
+}
+
+.team_img {
+    transition: transform 0.6s ease;
+
+}
+
+.team_img:hover {
+    cursor: pointer;
+    transform: translateY(-10px);
+}
